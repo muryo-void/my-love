@@ -5,7 +5,7 @@ const MINUTE = SECOND * 60;
 const HOUR = MINUTE * 60;
 const DAY = HOUR * 24;
 
-let dateStart = "2022-08-12";
+let anniversary = "2022-08-12";
 
 function countDays(start, end) {
   const utcStart = Date.UTC(start.getFullYear(), start.getMonth(), start.getDate());
@@ -53,7 +53,7 @@ function countRelativeDays(start, end) {
 }
 
 function getStatistics() {
-  let start = new Date(dateStart + "T00:00:00");
+  let start = new Date(anniversary + "T00:00:00");
   let end = new Date(Date.now());
 
   let days = countDays(start, end);
@@ -66,5 +66,19 @@ function getStatistics() {
   return { days, weeks, months, years, relativeMonths, relativeDays };
 }
 
+function showStatistics(stats) {
+  document.getElementById("days").textContent = stats.days.toLocaleString("de-DE");
+  document.getElementById("weeks").textContent = stats.weeks.toLocaleString("de-DE");
+  document.getElementById("months").textContent = stats.months.toLocaleString("de-DE");
+  document.getElementById("time").textContent =
+    `${stats.years} Jahre, ${stats.relativeMonths} Monate und ${stats.relativeDays} Tage`;
+  let anniversaryDate = new Date(anniversary);
+  document.getElementById("anniversary").textContent = anniversaryDate.toLocaleDateString("de-DE", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+}
+
 const stats = getStatistics();
-console.log(stats);
+showStatistics(stats);
