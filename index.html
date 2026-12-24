@@ -5,22 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Love</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dynalight&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header id="hero">
-      <img src="images/placeholder.svg" alt="image" id="hero-img" width="250px" />
-      <h1 id="title">Sofie & Adrian</h1>
-      <button id="settings-btn"><i class="fa-solid fa-gear"></i></button>
-      <button class="image-btn" id="prev-btn">
-        <i class="fa-solid fa-circle-chevron-left"></i>
-      </button>
-      <button class="image-btn" id="next-btn">
-        <i class="fa-solid fa-circle-chevron-right"></i>
-      </button>
+      <div>
+        <h1 id="title">Sofie & Adrian</h1>
+        <button id="settings-btn"><i class="fa-solid fa-gear"></i></button>
+      </div>
       <p id="anniversary"></p>
     </header>
     <main>
-      <div id="section1">
+      <div id="section1" class="section">
         <p>IHR SEID BEREITS ZUSAMMEN SEIT</p>
         <p id="time"></p>
       </div>
@@ -29,7 +30,7 @@
         <i class="fa-solid fa-heart"></i>
         <div class="horizontal-line"></div>
       </div>
-      <div id="section2">
+      <div id="section2" class="section">
         <p>IN ANDEREN WORTEN</p>
         <table>
           <tbody>

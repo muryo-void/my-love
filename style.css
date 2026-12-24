@@ -1,0 +1,142 @@
+/* Variablen */
+:root {
+  --main-bg-color: rgb(255, 255, 255);
+  --second-bg-color: rgb(255, 238, 241);
+  --text-primary: rgb(57, 57, 57);
+  --accent-primary: rgb(225, 90, 120);
+  --accent-secondary: rgb(234, 196, 212);
+}
+
+/* Globale Regeln */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Nunito, Montserrat, sans-serif;
+  background-color: var(--main-bg-color);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100dvh;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background-image:
+    linear-gradient(rgba(4, 9, 30, 0.4), rgba(4, 9, 30, 0.4)), url(images/image1.jpeg);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  min-height: 50dvh;
+  padding-top: 1rem;
+  color: white;
+}
+
+header div {
+  position: relative;
+  font-size: 1.4rem;
+  width: 100%;
+  text-align: center;
+  font-family: Dynalight, cursive;
+}
+
+header button {
+  position: absolute;
+  border: none;
+  background: none;
+  font-size: 1.6rem;
+  height: 100%;
+  top: 0;
+  right: 1rem;
+  color: white;
+  cursor: pointer;
+}
+
+header p {
+  font-weight: 700;
+  padding-bottom: 0.6rem;
+  font-size: 1.2rem;
+}
+
+/* Main */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 85%;
+  min-height: 50dvh;
+  padding: 1rem 0;
+}
+
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0;
+  gap: 1rem;
+}
+
+.section p {
+  font-weight: 800;
+}
+
+#time {
+  text-align: center;
+  background-color: var(--second-bg-color);
+  color: var(--accent-primary);
+  font-weight: 800;
+  padding: 1rem;
+  border-radius: 1rem;
+  width: 100%;
+}
+
+#dividing-line {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: var(--accent-secondary);
+  font-size: 1.2rem;
+}
+
+.horizontal-line {
+  background-color: var(--accent-secondary);
+  width: 40%;
+  height: 0.2rem;
+  border-radius: 0.1rem;
+}
+
+#section2 table {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border-collapse: separate;
+  border-spacing: 0 0.5rem;
+}
+
+#section2 table i {
+  font-size: 1.2rem;
+  padding-right: 0.3rem;
+}
+
+#days,
+#weeks,
+#months {
+  text-align: right;
+  font-weight: 700;
+}
