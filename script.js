@@ -82,3 +82,22 @@ function showStatistics(stats) {
 
 const stats = getStatistics();
 showStatistics(stats);
+
+// --- Images --- //
+document.getElementById("hero").addEventListener("click", (event) => {
+  if (event.target.closest("#settings-btn")) return;
+  changeImage();
+});
+const images = 3;
+
+for (let i = 1; i <= images; i++) {
+  const img = new Image();
+  img.src = `images/image${i}.jpeg`;
+}
+
+let counter = 1;
+function changeImage() {
+  counter = counter === images ? 1 : counter + 1;
+  document.getElementById("hero").style.backgroundImage =
+    `linear-gradient(rgba(4, 9, 30, 0.4), rgba(4, 9, 30, 0.4)), url(images/image${counter}.jpeg)`;
+}
