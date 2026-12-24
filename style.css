@@ -14,6 +14,10 @@
   box-sizing: border-box;
 }
 
+html {
+  height: 100%;
+}
+
 body {
   font-family: Nunito, Montserrat, sans-serif;
   background-color: var(--main-bg-color);
@@ -21,7 +25,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-height: 100dvh;
+  height: 100%;
   max-width: 450px;
   margin: 0 auto;
   overflow-x: hidden;
@@ -38,7 +42,7 @@ header {
   background-position: center;
   background-size: cover;
   width: 100%;
-  height: 50dvh;
+  height: 50%;
   min-height: 250px;
   padding-top: 1rem;
   color: white;
@@ -76,7 +80,6 @@ main {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1rem;
   width: 85%;
   gap: 0.6rem;
   padding: 0.75rem 0;
